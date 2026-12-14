@@ -12,7 +12,7 @@
     </p>
 </p>
 <div align="center">
-  <!-- Crates version -->
+  <!-- Crates version -- useless change -->
   <a href="https://crates.io/crates/dioxus">
     <img src="https://img.shields.io/crates/v/dioxus.svg?style=flat-square"
     alt="Crates.io version" />
